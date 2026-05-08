@@ -1,0 +1,7 @@
+1. Rotate Image (Leetcode)
+
+2. 1000111000 এমন স্ট্রিং দেয়া থাকবে + Number of Moves দেয়া থাকবে। ওই মুভ ইউজ করে Swap করে Lexicographicaly smallest string বানাতে হবে
+
+3. ২টা স্ট্রিং দেয়া থাকবে। প্রথম স্ট্রিংয়ের সিকোয়েন্স বাননানো লাগবে ২য় স্ট্রিং দিয়ে সবচেয়ে কম character অ্যাড করে। Example - ABC & ABB Given । Ans - ABCABC (CAC) অ্যাড করা লাগছে
+
+4. Text Justification: String + Number of line in a page + number of words in a line দেয়া থাকবে, ওই অনুযায়ী পেজ বানানো লাগবে

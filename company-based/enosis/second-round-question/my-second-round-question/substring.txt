@@ -1,0 +1,7 @@
+Given string s=0010100001001010 (contains all zero and one)
+return number of substring -> consecutive group of 0011 (substring) where count(0) == count(1)
+
+Example:
+    100010101
+    10 01 
+

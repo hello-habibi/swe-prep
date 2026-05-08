@@ -1,0 +1,19 @@
+1. Given a list of numbers, find the sum of the composite numbers.
+
+2. Print a zigzag pattern string.
+Input:
+BANGLADESH
+Output:
+B . . . L . . . S .
+. A . G . A . E . H
+. . N . . . D . . .
+
+3. Rotate a linked list by K (right rotate / left rotate).
+
+4. Given a relational database table, normalize it.
+
+5. Given an OOP problem.
+
+6. Given a Pythagoras problem: find the length of one side of a rectangle. Solve it without using any built-in function.
+
+7. Discuss a project that you found challenging and share your experience."
